@@ -1,4 +1,4 @@
-{
+export const data = {
   "name": "KultChain",
   "chain": "KLT",
   "rpc": [
@@ -24,3 +24,4 @@
     "standard": "EIP3091"
   }]
 }
+};
